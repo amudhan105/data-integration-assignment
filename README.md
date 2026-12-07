@@ -5,9 +5,12 @@
 ## Run In Locally Step by Step
 1. Install dependencies:
 pip install requests
+pip install matplotlib
 
 2. Run the script:
 python task_1_api_to_sqlite.py
+python task_2_student_test_score.py
+python task_3_csv_to_database.py
 
 
 ---
