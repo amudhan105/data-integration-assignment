@@ -1,0 +1,14 @@
+4. Most Complex python Code I Have Written:
+Project: SOC Helper API - FastAPI Backend for SOC Analsts
+Link: https://github.com/amudhan105/soc-helper/blob/master/backend/main.py
+
+This has 5 APIs in one backend - Alert Triage, Log Analyzer, IP Lookup, Hash Generator, Quick Reference. It uses FastAPI, Pydantic for validation, regex to extract IPs from logs,
+and requests for threat intel. Hardest part was severity logic - e.g. "ransomware" = CRITICAL, "port scan" = MEDIUM and the alert can have multiple tags.
+
+
+5. Most Complex Database code I Have Written:
+Project: TB Medical Research AIP Workflow
+Link: https://github.com/amudhan105/Research_palentirTB/blob/main/app.py
+
+The 2 Databases used here. Databricks Unity Catalog for Gold tables gold_chunks, gold_entities, gold_chunk_entity_join with PK/FK. MySQL for operational write-back table article_reviews.
+My app.py reads from Databricks with SELECT and writes to MySQL with INSERT ... ON DUPLICATE KEY UPDATE. Credentials are in st.secrets / env vars, not hardcoded. 
