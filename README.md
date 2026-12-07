@@ -1,5 +1,7 @@
 # Python Data Integration Assignment
 
+# problem_Statement.01
+
 ## Run In Locally Step by Step
 1. Install dependencies:
 pip install requests
@@ -24,4 +26,11 @@ task_1_api_to_sqlite.py
 (8, 'Automate the Boring Stuff with Python', 'Al Sweigart', 2015)
 (9, 'Programming Python', 'Mark Lutz', 1996)
 (10, 'Think Python', 'Allen B. Downey, Allen Downey', 2009)
+```
 
+
+task_2_student_test_score.py
+```bash
+Average Score: 87.00
+scores_chart.png
+```
