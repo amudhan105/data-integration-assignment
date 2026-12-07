@@ -13,6 +13,7 @@ python task_1_api_to_sqlite.py
 ## Sample Outputs
 
 task_1_api_to_sqlite.py
+```bash
 (1, 'Learning Python', 'Mark Lutz, David Ascher', 1999)
 (2, 'Python For Data Analysis', 'Wes McKinney', 2012)
 (3, 'Fluent Python', 'Luciano Ramalho', 2015)
