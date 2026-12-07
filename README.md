@@ -14,8 +14,11 @@ python task_1_api_to_sqlite.py
 
 ## Sample Outputs
 
-task_1_api_to_sqlite.py
 ```bash
+
+run:
+task_1_api_to_sqlite.py
+
 (1, 'Learning Python', 'Mark Lutz, David Ascher', 1999)
 (2, 'Python For Data Analysis', 'Wes McKinney', 2012)
 (3, 'Fluent Python', 'Luciano Ramalho', 2015)
@@ -29,8 +32,30 @@ task_1_api_to_sqlite.py
 ```
 
 
-task_2_student_test_score.py
+
 ```bash
+
+run:
+task_2_student_test_score.py
+
+read student name and test scores and calculate average
+
 Average Score: 87.00
 scores_chart.png
+
+```
+
+task_3_csv_to_database.py
+```bash
+
+reads data from 'users.csv'
+stores data in 'users.db'
+
+Run:
+python task_3_csv_to_database.py
+
+output:
+
+[(1, 'Amudhan', 'amudhan2003@gamil.com'), (2, 'Keerthana Rampa', 'keerthana1245@gmail.com'), (3, 'Atharva Shah', 'atharva1786@gmail.com'), (4, 'Guarav Kumar Mishra', 'guaravk1230@gmail.com'), (5, 'Mehlam Shakir', 'mehlams4567@gmail.com')]
+
 ```
