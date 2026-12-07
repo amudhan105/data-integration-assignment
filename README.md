@@ -45,14 +45,15 @@ scores_chart.png
 
 ```
 
-task_3_csv_to_database.py
+
 ```bash
+
+Run:
+python task_3_csv_to_database.py
 
 reads data from 'users.csv'
 stores data in 'users.db'
 
-Run:
-python task_3_csv_to_database.py
 
 output:
 
