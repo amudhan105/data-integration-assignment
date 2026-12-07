@@ -2,14 +2,16 @@
 
 ## Run In Locally Step by Step
 1. Install dependencies:
-'''bash
+pip install requests
+
+2. Run the script:
 python task_1_api_to_sqlite.py
-'''
+
 
 ---
 
 ## Sample Outputs
-'''text
+
 task_1_api_to_sqlite.py
 (1, 'Learning Python', 'Mark Lutz, David Ascher', 1999)
 (2, 'Python For Data Analysis', 'Wes McKinney', 2012)
@@ -21,4 +23,4 @@ task_1_api_to_sqlite.py
 (8, 'Automate the Boring Stuff with Python', 'Al Sweigart', 2015)
 (9, 'Programming Python', 'Mark Lutz', 1996)
 (10, 'Think Python', 'Allen B. Downey, Allen Downey', 2009)
-'''
+
